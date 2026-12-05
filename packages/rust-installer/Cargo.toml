@@ -1,0 +1,21 @@
+[workspace]
+
+[package]
+name = "rust-code-setup"
+version = "2.4.5"
+edition = "2021"
+
+[dependencies]
+flate2 = "1"
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_System_Registry",
+] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

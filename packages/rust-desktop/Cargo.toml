@@ -1,0 +1,43 @@
+[package]
+name = "rust-code"
+version = "2.4.5"
+edition = "2021"
+description = "Rust Code Desktop — Lightweight native Rust shell for OpenCode"
+
+# Standalone package: depends on the server workspace by path but is not a member of it.
+[workspace]
+
+[dependencies]
+mimalloc = "0.1"
+tao = "0.31"
+wry = "0.48"
+rust-code-server = { path = "../rust-code-server" }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "process", "time", "sync"] }
+hyper = { version = "1", features = ["full"] }
+hyper-util = { version = "0.1", features = ["full"] }
+http-body-util = "0.1"
+bytes = "1"
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+include_dir = "0.7"
+rfd = "0.15"
+arboard = "3"
+png = "0.17"
+open = "5"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Dwm",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_System_Threading",
+] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

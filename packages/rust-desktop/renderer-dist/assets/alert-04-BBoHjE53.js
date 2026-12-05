@@ -1,0 +1,1 @@
+var e=``+new URL(`alert-04-CaGsIGFP.aac`,import.meta.url).href;export{e as default};

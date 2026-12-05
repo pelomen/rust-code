@@ -1,0 +1,1 @@
+var e=``+new URL(`staplebops-04-olyHi8qQ.aac`,import.meta.url).href;export{e as default};

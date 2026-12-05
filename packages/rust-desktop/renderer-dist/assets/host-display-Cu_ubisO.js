@@ -1,0 +1,1 @@
+function e(e,t=64){if(!URL.canParse(e))return``;let n=new URL(e).host;return n.length>t?`…${n.slice(1-t)}`:n}function t(t){if(!/^https?:\/\//i.test(t)||!URL.canParse(t))return;let n=new URL(t);if(!(n.username||n.password))return{scheme:`${n.protocol}//`,host:e(t,1/0),rest:`${n.pathname}${n.search}${n.hash}`}}export{t as n,e as t};

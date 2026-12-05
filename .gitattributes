@@ -1,0 +1,5 @@
+# Embedded UI bundle, catalog JSON, and lockfiles
+packages/rust-code-core/src/models_catalog.json linguist-vendored
+packages/rust-desktop/renderer-dist/** linguist-vendored
+packages/rust-desktop/src/bridge.js linguist-vendored
+Cargo.lock linguist-vendored

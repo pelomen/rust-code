@@ -1,0 +1,16 @@
+.DS_Store
+.idea
+.vscode
+.codex
+*~
+tmp
+target
+logs/
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+auth.json
+credentials.json
+packages/rust-installer/payload/*.gz
